@@ -55,6 +55,18 @@ Sensor data is acquired and processed by the STM32 microcontroller using Embedde
 - DS18B20 temperature measurement using 1-Wire communication.
 - Live monitoring through STM32CubeIDE debugging expressions.
 
+  ## Hardware Setup
+
+![Hardware_Setup](Images/Hardware_Setup/Projectphoto.jpeg)
+
+## Complete project Live Sensor Readings during test motor supply off
+
+![Live_Readings](Images/Live_Readings/Live_readings_Off.jpeg)
+
+## Complete project Live Sensor Readings during test motor supply on
+
+![Live_Readings](Images/Live_Readings/Live_Readings_On.jpeg)
+
 ## Testing Observations
 
 All five monitoring parameters were tested on the hardware prototype.
