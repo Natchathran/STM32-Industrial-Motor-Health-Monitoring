@@ -57,11 +57,11 @@ Sensor data is acquired and processed by the STM32 microcontroller using Embedde
 
   ## Hardware Setup
 
-![Hardware_Setup](Images/Hardware_Setup/Projectphoto.jpeg)
+![Hardware_Setup](Images/Hardware_Setup/Project_Photo.jpeg)
 
 ## Complete project Live Sensor Readings during test motor supply off
 
-![Live_Readings](Images/Live_Readings/Live_readings_Off.jpeg)
+![Live_Readings](Images/Live_Readings/Live_Readings_Off.jpeg)
 
 ## Complete project Live Sensor Readings during test motor supply on
 
